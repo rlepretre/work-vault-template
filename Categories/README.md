@@ -1,0 +1,1 @@
+**Categories** contains top-level overviews of notes per category (e.g. [[Meetings]], [[People]], [[Projects]], etc).

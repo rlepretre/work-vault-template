@@ -1,0 +1,1 @@
+**Attachments** for images, audio, videos, PDFs, etc.

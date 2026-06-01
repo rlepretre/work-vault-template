@@ -1,0 +1,1 @@
+**Daily** for daily notes, all named `YYYY-MM-DD.md`. Nothing is written in daily notes, they exist solely to be linked to from other entries.

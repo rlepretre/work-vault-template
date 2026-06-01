@@ -1,0 +1,1 @@
+**Clippings** to save things other people wrote, mostly essays and articles.
